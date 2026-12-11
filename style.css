@@ -46,7 +46,7 @@ h2{font-weight:800;font-size:clamp(30px,3.6vw,46px);line-height:1.1;letter-spaci
 .why ol{list-style:none;margin:0;padding:0;counter-reset:n;display:grid;gap:0}
 .why li{counter-increment:n;display:grid;grid-template-columns:130px 1fr;gap:24px;padding:28px 0;border-top:1px solid var(--steel);align-items:start}
 .why li:last-child{border-bottom:1px solid var(--steel)}
-.why li::before{content:"0" counter(n);font-weight:800;font-size:72px;line-height:1;color:var(--navy);letter-spacing:-.03em}
+.why li::before{content:counter(n);font-weight:800;font-size:72px;line-height:1;color:var(--navy);letter-spacing:-.03em}
 .why li:last-child::before{color:var(--red)}
 .why li b{display:block;font-size:22px;margin-bottom:4px}
 .how{background:var(--navy);color:var(--steel)}.how .route{width:100%;height:auto;display:block;margin:40px 0 0;border-bottom:3px solid var(--red)}
